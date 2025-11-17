@@ -9,12 +9,17 @@ import { Card } from "@/components/ui/card"
 import { Youtube, Copy, CheckCheck, Loader2, LinkIcon, AlertCircle } from "lucide-react"
 import ReactMarkdown from "react-markdown"
 
+import { useAuth } from "@/contexts/auth-context"
+import { supabase } from "@/lib/supabase"
+
 export function SummarizerForm() {
   const [url, setUrl] = useState("")
   const [isLoading, setIsLoading] = useState(false)
   const [summary, setSummary] = useState("")
   const [error, setError] = useState("")
   const [copied, setCopied] = useState(false)
+
+  const { user, refreshUserAttempts } = useAuth()
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
@@ -25,10 +30,17 @@ export function SummarizerForm() {
     setSummary("")
 
     try {
+      // Получаем текущую сессию для JWT токена
+      const { data: { session }, error: sessionError } = await supabase.auth.getSession()
+      if (sessionError || !session) {
+        throw new Error('Необходимо авторизоваться для выполнения анализа')
+      }
+
       const response = await fetch('/api/summarize', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
+          'Authorization': `Bearer ${session.access_token}`,
         },
         body: JSON.stringify({ videoUrl: url }),
       })
@@ -40,6 +52,9 @@ export function SummarizerForm() {
       }
 
       setSummary(data.summary)
+
+      // Обновляем информацию о попытках пользователя
+      await refreshUserAttempts()
     } catch (err) {
       setError(err instanceof Error ? err.message : 'An error occurred')
     } finally {

@@ -1,0 +1,13 @@
+var R=require("../../../chunks/[turbopack]_runtime.js")("server/app/api/summarize/route.js")
+R.c("server/chunks/[root-of-the-server]__d0160b7d._.js")
+R.c("server/chunks/node_modules_next_c2fbf52c._.js")
+R.c("server/chunks/node_modules_google-auth-library_3bf37d50._.js")
+R.c("server/chunks/node_modules_ws_4eadb33f._.js")
+R.c("server/chunks/node_modules_@google_genai_dist_node_index_mjs_0d0d6908._.js")
+R.c("server/chunks/node_modules_@supabase_storage-js_dist_module_ccb8d6df._.js")
+R.c("server/chunks/node_modules_@supabase_auth-js_dist_module_02e1b12e._.js")
+R.c("server/chunks/node_modules_d7673109._.js")
+R.c("server/chunks/[root-of-the-server]__1c127d09._.js")
+R.c("server/chunks/_next-internal_server_app_api_summarize_route_actions_3e77989a.js")
+R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/summarize/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/app/api/summarize/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports
