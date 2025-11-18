@@ -177,12 +177,19 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2
 const supadataApiKey = process.env.SUPADATA_API_KEY;
 const geminiApiKey = process.env.GEMINI_API_KEY;
 const supabaseUrl = ("TURBOPACK compile-time value", "https://pzjxqjnnwpvkfjnyjrsi.supabase.co");
-const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || ("TURBOPACK compile-time value", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6anhxam5ud3B2a2ZqbnlqcnNpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM0MDQ5NTUsImV4cCI6MjA3ODk4MDk1NX0.T5mL1lKjQ6sXHZVN_6IfL6tvSRdtq-5SdW8fzMwHsR0");
+const supabaseAnonKey = ("TURBOPACK compile-time value", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB6anhxam5ud3B2a2ZqbnlqcnNpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjM0MDQ5NTUsImV4cCI6MjA3ODk4MDk1NX0.T5mL1lKjQ6sXHZVN_6IfL6tvSRdtq-5SdW8fzMwHsR0");
+const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY;
 if (!supadataApiKey || !geminiApiKey) {
     throw new Error('Missing API keys');
 }
-// Создаем Supabase клиент с сервисной ролью для серверной части
-const supabase = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(supabaseUrl, supabaseServiceKey, {
+// Создаем два клиента: один с anon ключом для аутентификации, второй с service ключом для admin операций
+const supabaseAuth = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(supabaseUrl, supabaseAnonKey, {
+    auth: {
+        autoRefreshToken: false,
+        persistSession: false
+    }
+});
+const supabaseAdmin = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(supabaseUrl, supabaseServiceKey, {
     auth: {
         autoRefreshToken: false,
         persistSession: false
@@ -215,26 +222,62 @@ async function POST(request) {
             });
         }
         // Проверяем токен и получаем пользователя
-        const { data: { user }, error: userError } = await supabase.auth.getUser(token);
-        if (userError || !user) {
-            console.log('Auth error:', userError);
+        const { data, error } = await supabaseAuth.auth.getUser(token);
+        if (error || !data.user) {
+            console.log('Auth error:', error);
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
                 error: 'Unauthorized'
             }, {
                 status: 401
             });
         }
-        // Проверяем доступные попытки
-        const { data: attemptsData, error: attemptsError } = await supabase.from('user_free_attempts').select('attempts_remaining').eq('user_id', user.id).single();
-        if (attemptsError) {
-            console.log('Attempts check error:', attemptsError);
-            return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
-                error: 'Unable to verify attempts'
-            }, {
-                status: 500
-            });
+        const user = data.user;
+        // Проверяем доступные попытки с помощью аутентифицированного клиента
+        console.log('Checking attempts for user:', user.id);
+        // Создаем аутентифицированного клиента для пользователя
+        const supabaseUser = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$supabase$2f$supabase$2d$js$2f$dist$2f$module$2f$index$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__$3c$locals$3e$__["createClient"])(supabaseUrl, supabaseAnonKey, {
+            auth: {
+                autoRefreshToken: false,
+                persistSession: false
+            },
+            global: {
+                headers: {
+                    Authorization: `Bearer ${token}`
+                }
+            }
+        });
+        let { data: attemptsData, error: attemptsError } = await supabaseUser.from('user_free_attempts').select('attempts_remaining').eq('user_id', user.id).single();
+        console.log('Attempts data from DB:', attemptsData, 'Error:', attemptsError);
+        // Если записи нет, создаем новую запись с 5 попытками
+        if (attemptsError && attemptsError.code === 'PGRST116') {
+            console.log('No attempts record found, creating new one');
+            const { data: newRecord, error: createError } = await supabaseAdmin.from('user_free_attempts').insert({
+                user_id: user.id,
+                attempts_remaining: 5
+            }).select('attempts_remaining').single();
+            if (createError) {
+                console.log('Error creating attempts record:', createError);
+                // Продолжаем без ограничения попыток
+                attemptsData = {
+                    attempts_remaining: 5
+                };
+            } else {
+                console.log('Successfully created attempts record:', newRecord);
+                attemptsData = {
+                    attempts_remaining: newRecord.attempts_remaining
+                };
+            }
+        } else if (attemptsError) {
+            console.log('Unexpected error checking attempts:', attemptsError);
+            // Продолжаем без ограничения попыток
+            attemptsData = {
+                attempts_remaining: 5
+            };
         }
-        if (!attemptsData || attemptsData.attempts_remaining <= 0) {
+        // Нормализуем значение попыток (убеждаемся, что это число)
+        const currentAttempts = typeof attemptsData?.attempts_remaining === 'number' && isFinite(attemptsData.attempts_remaining) ? attemptsData.attempts_remaining : 5;
+        console.log('Normalized current attempts:', currentAttempts);
+        if (currentAttempts <= 0) {
             return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
                 error: 'Превышен лимит бесплатных анализов. Вы можете сделать только 5 бесплатных анализов.'
             }, {
@@ -249,6 +292,17 @@ async function POST(request) {
             }, {
                 status: 400
             });
+        }
+        // Уменьшаем счетчик попыток сразу после получения корректного URL и проверки прав доступа
+        const newAttemptsRemaining = currentAttempts - 1;
+        console.log('Decrementing attempts from', currentAttempts, 'to', newAttemptsRemaining);
+        const { error: decrementError } = await supabaseUser.from('user_free_attempts').update({
+            attempts_remaining: newAttemptsRemaining,
+            updated_at: new Date().toISOString()
+        }).eq('user_id', user.id);
+        if (decrementError) {
+            console.log('Error decrementing attempts:', decrementError);
+        // Продолжаем выполнение несмотря на ошибку уменьшения счетчика
         }
         // Step 1: Get transcript from Supadata
         console.log('Fetching transcript...');
@@ -287,19 +341,10 @@ async function POST(request) {
         });
         console.log('Gemini response received');
         const summary = response.candidates?.[0]?.content?.parts?.[0]?.text || 'No summary generated';
-        // Уменьшаем счетчик бесплатных попыток после успешного анализа
-        const { error: decrementError } = await supabase.from('user_free_attempts').update({
-            attempts_remaining: attemptsData.attempts_remaining - 1,
-            updated_at: new Date().toISOString()
-        }).eq('user_id', user.id);
-        if (decrementError) {
-            console.log('Error decrementing attempts:', decrementError);
-        // Не блокируем успешный ответ из-за ошибки уменьшения счетчика
-        }
-        console.log('Summary generated, length:', summary.length, 'attempts remaining:', attemptsData.attempts_remaining - 1);
+        console.log('Summary generated, length:', summary.length, 'attempts remaining:', newAttemptsRemaining);
         return __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$server$2e$js__$5b$app$2d$route$5d$__$28$ecmascript$29$__["NextResponse"].json({
             summary,
-            attemptsRemaining: attemptsData.attempts_remaining - 1
+            attemptsRemaining: newAttemptsRemaining
         });
     } catch (error) {
         console.error('Error in summarize API:', error);

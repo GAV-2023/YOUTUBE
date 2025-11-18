@@ -1,2 +1,1652 @@
-[00:00:02.481] Server  LOG      ✓ Ready in 1728ms
-[00:32:29.401] Server  LOG      ○ Compiling / ...
+[00:00:02.337] Server  LOG      ✓ Ready in 1640ms
+[00:01:04.896] Server  LOG      ○ Compiling / ...
+[00:01:14.198] Server  ERROR    ⨯ [next]/internal/font/google/manrope_6acb03e6.module.css:17:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  15 |   font-display: swap;
+  16 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 17 |   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+     |         ^
+  18 | }
+  19 | /* greek */
+  20 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+[next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:14.250] Server  WARN     ⚠ [next]/internal/font/google/6ab0db14f70d8ed6-s.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2
+
+
+[00:01:14.251] Server  WARN     ⚠ [next]/internal/font/google/d3fe2f289711ac3f-s.p.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2
+
+
+[00:01:17.793] Server  WARN     ⚠ [next]/internal/font/google/6ab0db14f70d8ed6-s.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2
+
+
+[00:01:17.794] Server  WARN     ⚠ [next]/internal/font/google/d3fe2f289711ac3f-s.p.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2
+
+
+[00:01:17.890] Browser ERROR   uncaughtError: Error: [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:18.290] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:18.290] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:19.529] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:31.285] Server  ERROR    ⨯ [next]/internal/font/google/manrope_6acb03e6.module.css:17:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  15 |   font-display: swap;
+  16 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2%22,%22preload%22:true,%22has_size_adjust%22:true}) format('woff2');
+> 17 |   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+     |         ^
+  18 | }
+  19 | /* greek */
+  20 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+
+[next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:31.289] Server  WARN     ⚠ [next]/internal/font/google/6ab0db14f70d8ed6-s.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2
+
+
+[00:01:31.289] Server  WARN     ⚠ [next]/internal/font/google/d3fe2f289711ac3f-s.p.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2
+
+
+[00:01:31.454] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:32.099] Server  WARN     ⚠ [next]/internal/font/google/6ab0db14f70d8ed6-s.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2
+
+
+[00:01:32.099] Server  WARN     ⚠ [next]/internal/font/google/d3fe2f289711ac3f-s.p.woff2
+Error while requesting resource
+There was an issue requesting https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggOxSvfedN62Zw.woff2
+
+
+[00:01:32.124] Browser ERROR   uncaughtError: Error: [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+[00:01:32.318] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:32.963] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:01:32.963] Browser ERROR   [next]/internal/font/google/manrope_6acb03e6.module.css:44:9
+Module not found: Can't resolve '@vercel/turbopack-next/internal/font/google/font'
+  42 |   font-display: swap;
+  43 |   src: url(@vercel/turbopack-next/internal/font/google/font?{%22url%22:%22https://fonts.gstatic.com/s/manrope/v20/xn7gYHE41ni1AdIRggmxSvfedN62Zw.woff2%22,%22preload%22:false,%22has_size_adjust%22:true}) format('woff2');
+> 44 |   unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+     |         ^
+  45 | }
+  46 | /* latin */
+  47 | @font-face {
+
+Import map: Resolved by import map
+
+Import trace:
+  Server Component:
+    [next]/internal/font/google/manrope_6acb03e6.module.css
+    [next]/internal/font/google/manrope_6acb03e6.js
+    ./app/layout.tsx
+
+https://nextjs.org/docs/messages/module-not-found
+[00:02:52.966] Server  LOG      ✓ Compiled in 308ms
+[00:02:59.528] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:00.014] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:00.621] Browser LOG     Loading attempts for user: d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:03:00.621] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:00.621] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:00.621] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763424904437}
+[00:03:00.621] Browser LOG     Auth state changed: INITIAL_SESSION d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:03:00.621] Browser LOG     Loading attempts for user: d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:03:01.126] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:03:01.126] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:01.126] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:01.126] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763424904949}
+[00:03:03.218] Server  LOG     API /user-attempts called
+[00:03:03.225] Server  LOG     Authorization header present: true
+[00:03:03.225] Server  LOG     Token received, validating...
+[00:03:04.375] Server  LOG     User validated, getting attempts for user: "d31d939e-d16d-4181-8ed8-e907aab9e84e"
+[00:03:04.527] Server  LOG     Attempts error: {}
+[00:03:04.528] Server  LOG     Other database error: {}
+[00:03:04.705] Server  LOG     API /user-attempts called
+[00:03:04.706] Server  LOG     Authorization header present: true
+[00:03:04.706] Server  LOG     Token received, validating...
+[00:03:04.750] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:04.925] Server  LOG     User validated, getting attempts for user: "d31d939e-d16d-4181-8ed8-e907aab9e84e"
+[00:03:05.065] Server  LOG     Attempts error: {}
+[00:03:05.066] Server  LOG     Other database error: {}
+[00:03:05.170] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:09.222] Browser LOG     Auth state changed: SIGNED_IN 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:09.222] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:09.235] Server  LOG     API /user-attempts called
+[00:03:09.236] Server  LOG     Authorization header present: true
+[00:03:09.236] Server  LOG     Token received, validating...
+[00:03:09.859] Server  LOG     User validated, getting attempts for user: "61ee81ba-b08e-45a1-be7d-eddc46a8e0ec"
+[00:03:09.964] Server  LOG     Attempts error: {}
+[00:03:09.965] Server  LOG     Other database error: {}
+[00:03:10.083] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:19.633] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:20.226] Server  LOG     API /user-attempts called
+[00:03:20.234] Server  LOG     Authorization header present: true
+[00:03:20.235] Server  LOG     Token received, validating...
+[00:03:20.436] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:20.436] Browser LOG     Auth state changed: INITIAL_SESSION 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:20.436] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:20.436] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:20.436] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:20.436] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763424924209}
+[00:03:22.311] Server  LOG     User validated, getting attempts for user: "61ee81ba-b08e-45a1-be7d-eddc46a8e0ec"
+[00:03:22.407] Server  LOG     Attempts error: {}
+[00:03:22.408] Server  LOG     Other database error: {}
+[00:03:22.466] Server  LOG     API /user-attempts called
+[00:03:22.467] Server  LOG     Authorization header present: true
+[00:03:22.467] Server  LOG     Token received, validating...
+[00:03:22.514] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:22.623] Server  LOG     User validated, getting attempts for user: "61ee81ba-b08e-45a1-be7d-eddc46a8e0ec"
+[00:03:22.759] Server  LOG     Attempts error: {}
+[00:03:22.760] Server  LOG     Other database error: {}
+[00:03:22.867] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:37.178] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:37.611] Server  LOG     API /user-attempts called
+[00:03:37.612] Server  LOG     Authorization header present: true
+[00:03:37.613] Server  LOG     Token received, validating...
+[00:03:37.712] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:37.712] Browser LOG     Auth state changed: INITIAL_SESSION 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:37.712] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:37.712] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:37.712] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:37.712] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763424941474}
+[00:03:38.710] Server  LOG     User validated, getting attempts for user: "61ee81ba-b08e-45a1-be7d-eddc46a8e0ec"
+[00:03:38.807] Server  LOG     Attempts error: {}
+[00:03:38.807] Server  LOG     Other database error: {}
+[00:03:38.889] Server  LOG     API /user-attempts called
+[00:03:38.890] Server  LOG     Authorization header present: true
+[00:03:38.890] Server  LOG     Token received, validating...
+[00:03:38.922] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:39.063] Server  LOG     User validated, getting attempts for user: "61ee81ba-b08e-45a1-be7d-eddc46a8e0ec"
+[00:03:39.256] Server  LOG     Attempts error: {}
+[00:03:39.257] Server  LOG     Other database error: {}
+[00:03:39.377] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:03:53.258] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:53.579] Browser LOG     Auth state changed: SIGNED_IN 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:53.579] Browser LOG     Loading attempts for user: 61ee81ba-b08e-45a1-be7d-eddc46a8e0ec
+[00:03:53.579] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:53.579] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:53.579] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763424957401}
+[00:06:07.741] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:07.960] Server  LOG     API /user-attempts called
+[00:06:07.960] Server  LOG     Authorization header present: true
+[00:06:07.962] Server  LOG     Token received, validating...
+[00:06:08.010] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:06:08.010] Browser LOG     Auth state changed: INITIAL_SESSION 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:06:08.010] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:06:08.428] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:08.428] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:08.428] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425092260}
+[00:06:09.252] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:06:09.253] Server  LOG     Using fallback - returning default attempts
+[00:06:09.323] Server  LOG     API /user-attempts called
+[00:06:09.327] Server  LOG     Authorization header present: true
+[00:06:09.328] Server  LOG     Token received, validating...
+[00:06:09.360] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:06:09.605] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:06:09.605] Server  LOG     Using fallback - returning default attempts
+[00:06:09.712] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:06:29.413] Server  LOG     API called with keys: {}
+[00:06:30.285] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:06:38.383] Browser LOG     Sign out button clicked
+[00:06:38.384] Browser LOG     Signing out...
+[00:06:39.131] Browser ERROR   Sign out error: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:06:39.131] Browser LOG     Sign out result: {"error":{"__isAuthError":true,"name":"AuthSessionMissingError","status":400}}
+[00:06:39.131] Browser ERROR   Sign out failed: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:06:40.118] Browser LOG     Sign out button clicked
+[00:06:40.118] Browser LOG     Signing out...
+[00:06:40.216] Browser ERROR   Sign out error: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:06:40.216] Browser LOG     Sign out result: {"error":{"__isAuthError":true,"name":"AuthSessionMissingError","status":400}}
+[00:06:40.216] Browser ERROR   Sign out failed: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:12:38.474] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:12:39.144] Server  LOG     API /user-attempts called
+[00:12:39.145] Server  LOG     Authorization header present: true
+[00:12:39.146] Server  LOG     Token received, validating...
+[00:12:39.496] Browser LOG     Loading attempts for user: d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:12:39.497] Browser LOG     Auth state changed: INITIAL_SESSION d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:12:39.497] Browser LOG     Loading attempts for user: d31d939e-d16d-4181-8ed8-e907aab9e84e
+[00:12:39.507] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:12:39.507] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:12:39.507] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425483325}
+[00:12:49.974] Server  ERROR   TypeError: fetch failed
+[00:12:50.329] Server  LOG     Auth error: AuthRetryableFetchError: fetch failed
+[00:12:50.330] Server  LOG     Using fallback - returning default attempts
+[00:12:50.452] Server  LOG     API /user-attempts called
+[00:12:50.455] Server  LOG     Authorization header present: true
+[00:12:50.456] Server  LOG     Token received, validating...
+[00:12:50.466] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:12:51.168] Server  LOG     User validated, getting attempts for user: "d31d939e-d16d-4181-8ed8-e907aab9e84e"
+[00:12:51.319] Server  LOG     Attempts error: {}
+[00:12:51.320] Server  LOG     Other database error: {}
+[00:12:51.430] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:12:56.070] Browser LOG     Sign out button clicked
+[00:12:56.070] Browser LOG     Signing out...
+[00:12:57.520] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:12:57.520] Browser LOG     Sign out successful
+[00:12:57.520] Browser LOG     Sign out result: {}
+[00:13:40.029] Server  LOG     API /user-attempts called
+[00:13:40.030] Server  LOG     Authorization header present: true
+[00:13:40.030] Server  LOG     Token received, validating...
+[00:13:40.068] Browser LOG     Auth state changed: SIGNED_IN 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:13:40.068] Browser LOG     Loading attempts for user: 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:13:40.968] Server  LOG     User validated, getting attempts for user: "46b4f844-9377-4edc-84ca-bda80f44ffdf"
+[00:13:41.056] Server  LOG     Attempts error: {}
+[00:13:41.057] Server  LOG     Other database error: {}
+[00:13:41.164] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:14:15.850] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:16.119] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:16.383] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:14:16.445] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:14:17.419] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:17.419] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:17.419] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425581238}
+[00:14:17.461] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:17.461] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:17.462] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425581280}
+[00:14:25.506] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:26.093] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:14:27.897] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:14:28.397] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:14:30.875] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:30.875] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:30.875] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425594689}
+[00:14:31.024] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:14:31.024] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:14:31.024] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425594838}
+[00:14:59.840] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:00.559] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:15:05.011] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:05.461] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:15:06.523] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:06.523] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:06.523] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425630343}
+[00:15:06.926] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:06.926] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:06.926] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425630745}
+[00:15:34.259] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:34.921] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:15:39.041] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:39.542] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:15:48.447] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:15:49.208] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:15:49.523] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:49.523] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:49.523] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425673340}
+[00:15:55.275] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:15:56.031] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:15:56.031] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:15:56.031] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425679847}
+[00:16:07.363] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:07.792] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:16:09.013] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:09.013] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:09.013] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425692833}
+[00:16:09.480] Server  LOG     API /user-attempts called
+[00:16:09.480] Server  LOG     Authorization header present: true
+[00:16:09.480] Server  LOG     Token received, validating...
+[00:16:09.510] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:16:09.510] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:16:10.014] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:16:10.110] Server  LOG     Attempts error: {}
+[00:16:10.111] Server  LOG     Other database error: {}
+[00:16:10.217] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:16:13.195] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:13.899] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:14.181] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:16:14.616] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:14.616] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:14.616] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425698432}
+[00:16:37.430] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:37.430] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:16:40.273] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:41.076] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:16:42.426] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:42.426] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:42.426] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425726078}
+[00:16:42.626] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:42.626] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:42.626] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425726446}
+[00:16:57.242] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:16:57.857] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:16:58.595] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:16:58.595] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:16:58.595] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425742347}
+[00:16:59.764] Server  LOG     API /user-attempts called
+[00:16:59.764] Server  LOG     Authorization header present: true
+[00:16:59.764] Server  LOG     Token received, validating...
+[00:16:59.822] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:16:59.822] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:00.358] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:00.456] Server  LOG     Attempts error: {}
+[00:17:00.457] Server  LOG     Other database error: {}
+[00:17:00.570] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:05.271] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:05.747] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:06.561] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:06.561] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:06.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425750318}
+[00:17:07.879] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:07.985] Server  LOG     API /user-attempts called
+[00:17:07.987] Server  LOG     Authorization header present: true
+[00:17:07.987] Server  LOG     Token received, validating...
+[00:17:08.022] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:08.022] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:08.284] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:08.527] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:08.660] Server  LOG     Attempts error: {}
+[00:17:08.661] Server  LOG     Other database error: {}
+[00:17:08.776] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:08.999] Server  LOG     API /user-attempts called
+[00:17:08.999] Server  LOG     Authorization header present: true
+[00:17:09.000] Server  LOG     Token received, validating...
+[00:17:09.035] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:09.035] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:09.035] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425752852}
+[00:17:09.068] Browser LOG     Refreshing user attempts after successful analysis
+[00:17:09.068] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:09.122] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:09.307] Server  LOG     Attempts error: {}
+[00:17:09.307] Server  LOG     Other database error: {}
+[00:17:09.631] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:11.232] Server  LOG     API /user-attempts called
+[00:17:11.232] Server  LOG     Authorization header present: true
+[00:17:11.233] Server  LOG     Token received, validating...
+[00:17:11.274] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:11.274] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:11.511] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:12.340] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:12.459] Server  LOG     Attempts error: {}
+[00:17:12.460] Server  LOG     Other database error: {}
+[00:17:12.597] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:12.762] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:13.366] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:13.366] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:13.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425757184}
+[00:17:14.912] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:15.327] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:15.704] Server  LOG     API /user-attempts called
+[00:17:15.705] Server  LOG     Authorization header present: true
+[00:17:15.705] Server  LOG     Token received, validating...
+[00:17:15.764] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:15.764] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:15.871] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:15.871] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:15.871] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425759690}
+[00:17:16.158] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:16.261] Server  LOG     Attempts error: {}
+[00:17:16.261] Server  LOG     Other database error: {}
+[00:17:16.379] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:17.589] Server  LOG     API /user-attempts called
+[00:17:17.590] Server  LOG     Authorization header present: true
+[00:17:17.590] Server  LOG     Token received, validating...
+[00:17:17.636] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:17.636] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:17.767] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:17.857] Server  LOG     Attempts error: {}
+[00:17:17.858] Server  LOG     Other database error: {}
+[00:17:17.971] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:19.046] Server  LOG     API /user-attempts called
+[00:17:19.046] Server  LOG     Authorization header present: true
+[00:17:19.046] Server  LOG     Token received, validating...
+[00:17:19.132] Browser LOG     Refreshing user attempts after successful analysis
+[00:17:19.133] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:19.172] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:19.307] Server  LOG     Attempts error: {}
+[00:17:19.310] Server  LOG     Other database error: {}
+[00:17:19.579] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:29.761] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:30.290] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:32.744] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:34.302] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:34.336] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:34.336] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:34.336] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425778157}
+[00:17:35.725] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:35.725] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:35.725] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425779537}
+[00:17:36.232] Server  LOG     API /user-attempts called
+[00:17:36.233] Server  LOG     Authorization header present: true
+[00:17:36.233] Server  LOG     Token received, validating...
+[00:17:36.269] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:36.269] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:37.110] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:37.206] Server  LOG     Attempts error: {}
+[00:17:37.208] Server  LOG     Other database error: {}
+[00:17:39.269] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:39.658] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:40.278] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:40.278] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:40.278] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425784099}
+[00:17:41.052] Server  LOG     API /user-attempts called
+[00:17:41.056] Server  LOG     Authorization header present: true
+[00:17:41.057] Server  LOG     Token received, validating...
+[00:17:41.079] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:41.079] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:17:41.264] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:17:41.359] Server  LOG     Attempts error: {}
+[00:17:41.360] Server  LOG     Other database error: {}
+[00:17:41.471] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:17:44.658] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:46.380] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:17:46.773] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:17:47.366] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:17:47.366] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:17:47.366] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425791186}
+[00:18:19.768] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:20.655] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:21.434] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:21.806] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:22.462] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:22.462] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:22.462] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425826286}
+[00:18:22.465] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:22.465] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:22.465] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425826289}
+[00:18:24.001] Server  LOG     API /user-attempts called
+[00:18:24.001] Server  LOG     Authorization header present: true
+[00:18:24.001] Server  LOG     Token received, validating...
+[00:18:24.059] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:24.059] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:24.558] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:24.656] Server  LOG     Attempts error: {}
+[00:18:24.656] Server  LOG     Other database error: {}
+[00:18:24.761] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:26.369] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:26.601] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:27.163] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:27.163] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:27.163] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425830984}
+[00:18:30.058] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:30.423] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:30.552] Server  LOG     API /user-attempts called
+[00:18:30.552] Server  LOG     Authorization header present: true
+[00:18:30.552] Server  LOG     Token received, validating...
+[00:18:30.614] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:30.614] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:30.914] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:30.914] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:30.914] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425834737}
+[00:18:33.176] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:33.310] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:33.458] Server  LOG     Attempts error: {}
+[00:18:33.458] Server  LOG     Other database error: {}
+[00:18:33.489] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:33.915] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:33.915] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:33.915] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425837737}
+[00:18:34.102] Server  LOG     API /user-attempts called
+[00:18:34.106] Server  LOG     Authorization header present: true
+[00:18:34.107] Server  LOG     Token received, validating...
+[00:18:34.160] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:34.160] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:34.221] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:36.658] Server  LOG     Attempts error: {}
+[00:18:36.658] Server  LOG     Other database error: {}
+[00:18:36.759] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:37.169] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:37.613] Server  LOG     API /user-attempts called
+[00:18:37.613] Server  LOG     Authorization header present: true
+[00:18:37.614] Server  LOG     Token received, validating...
+[00:18:37.664] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:37.664] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:37.664] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425841488}
+[00:18:37.674] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:37.674] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:37.783] Server  LOG     API /user-attempts called
+[00:18:37.783] Server  LOG     Authorization header present: true
+[00:18:37.783] Server  LOG     Token received, validating...
+[00:18:37.812] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:37.872] Browser LOG     Refreshing user attempts after successful analysis
+[00:18:37.872] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:37.906] Server  LOG     Attempts error: {}
+[00:18:37.907] Server  LOG     Other database error: {}
+[00:18:38.013] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:38.310] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:38.406] Server  LOG     Attempts error: {}
+[00:18:38.407] Server  LOG     Other database error: {}
+[00:18:38.513] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:39.400] Server  LOG     API /user-attempts called
+[00:18:39.401] Server  LOG     Authorization header present: true
+[00:18:39.401] Server  LOG     Token received, validating...
+[00:18:39.459] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:39.459] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:39.513] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:39.529] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:39.606] Server  LOG     Attempts error: {}
+[00:18:39.607] Server  LOG     Other database error: {}
+[00:18:39.717] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:39.819] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:40.323] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:40.323] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:40.323] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425844143}
+[00:18:41.750] Server  LOG     API /user-attempts called
+[00:18:41.750] Server  LOG     Authorization header present: true
+[00:18:41.750] Server  LOG     Token received, validating...
+[00:18:41.808] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:41.808] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:41.861] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:41.956] Server  LOG     Attempts error: {}
+[00:18:41.957] Server  LOG     Other database error: {}
+[00:18:42.062] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:43.002] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:43.143] Server  LOG     API /user-attempts called
+[00:18:43.144] Server  LOG     Authorization header present: true
+[00:18:43.144] Server  LOG     Token received, validating...
+[00:18:43.228] Browser LOG     Refreshing user attempts after successful analysis
+[00:18:43.228] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:43.360] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:43.368] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:43.456] Server  LOG     Attempts error: {}
+[00:18:43.456] Server  LOG     Other database error: {}
+[00:18:43.645] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:45.007] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:45.579] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:45.579] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:45.579] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:45.579] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425849404}
+[00:18:46.513] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:46.513] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:46.513] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425850335}
+[00:18:48.287] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:48.841] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:49.463] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:49.463] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:49.463] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425853286}
+[00:18:49.582] Server  LOG     API /user-attempts called
+[00:18:49.582] Server  LOG     Authorization header present: true
+[00:18:49.583] Server  LOG     Token received, validating...
+[00:18:51.358] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:51.622] Server  LOG     API /user-attempts called
+[00:18:51.623] Server  LOG     Authorization header present: true
+[00:18:51.624] Server  LOG     Token received, validating...
+[00:18:51.660] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:51.660] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:51.775] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:51.862] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:51.908] Server  LOG     Attempts error: {}
+[00:18:51.909] Server  LOG     Other database error: {}
+[00:18:52.312] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:52.406] Server  LOG     Attempts error: {}
+[00:18:52.406] Server  LOG     Other database error: {}
+[00:18:52.413] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:52.413] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:52.413] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425856234}
+[00:18:52.511] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:53.098] Server  LOG     API /user-attempts called
+[00:18:53.099] Server  LOG     Authorization header present: true
+[00:18:53.100] Server  LOG     Token received, validating...
+[00:18:53.160] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:53.160] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:18:53.214] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:18:53.308] Server  LOG     Attempts error: {}
+[00:18:53.309] Server  LOG     Other database error: {}
+[00:18:53.417] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:18:56.961] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:57.642] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:18:57.866] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:18:58.363] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:18:58.363] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:18:58.363] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763425862187}
+[00:19:12.423] Server  LOG     API called with keys: {}
+[00:19:13.258] Server  LOG     Attempts check skipped: undefined
+[00:19:13.260] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:19:13.260] Server  LOG     Fetching transcript...
+[00:19:15.525] Server  LOG     Transcript response status: 200
+[00:19:15.534] Server  LOG     Transcript data received
+[00:19:15.535] Server  LOG     Transcript length: 2089
+[00:19:15.539] Server  LOG     Calling Gemini...
+[00:19:24.130] Server  LOG     Gemini response received
+[00:19:25.611] Server  LOG     Error decrementing attempts: {}
+[00:19:25.612] Server  LOG     Summary generated, length: 1918 "attempts remaining:" Infinity
+[00:19:25.651] Server  LOG     API /user-attempts called
+[00:19:25.652] Server  LOG     Authorization header present: true
+[00:19:25.652] Server  LOG     Token received, validating...
+[00:19:25.718] Browser LOG     Refreshing user attempts after successful analysis
+[00:19:25.718] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:19:25.821] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:19:25.956] Server  LOG     Attempts error: {}
+[00:19:25.957] Server  LOG     Other database error: {}
+[00:19:26.068] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:20:00.731] Browser LOG     Sign out button clicked
+[00:20:00.731] Browser LOG     Signing out...
+[00:20:01.313] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:20:01.313] Browser LOG     Sign out successful
+[00:20:01.313] Browser LOG     Sign out result: {}
+[00:20:05.785] Server  LOG     API /user-attempts called
+[00:20:05.786] Server  LOG     Authorization header present: true
+[00:20:05.786] Server  LOG     Token received, validating...
+[00:20:05.858] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:20:05.858] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:20:06.264] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:20:06.358] Server  LOG     Attempts error: {}
+[00:20:06.358] Server  LOG     Other database error: {}
+[00:20:06.465] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:22:18.646] Browser LOG     Sign out button clicked
+[00:22:18.646] Browser LOG     Signing out...
+[00:22:19.662] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:22:19.662] Browser LOG     Sign out successful
+[00:22:19.662] Browser LOG     Sign out result: {}
+[00:24:26.243] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:24:26.717] Browser LOG     Auth state changed: SIGNED_IN 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:24:26.717] Browser LOG     Loading attempts for user: 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:24:26.717] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:24:26.717] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:24:26.717] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763426190415}
+[00:25:03.245] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:03.714] Browser LOG     Auth state changed: SIGNED_IN 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:25:03.714] Browser LOG     Loading attempts for user: 46b4f844-9377-4edc-84ca-bda80f44ffdf
+[00:25:03.714] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:25:03.714] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:25:03.714] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763426227546}
+[00:25:18.963] Browser LOG     LocalStorage cleared
+[00:25:32.503] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:25:33.015] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:25:33.015] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:25:33.015] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763426256726}
+[00:25:33.137] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:25:58.045] Server  LOG     API /user-attempts called
+[00:25:58.045] Server  LOG     Authorization header present: true
+[00:25:58.045] Server  LOG     Token received, validating...
+[00:25:58.059] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:25:58.059] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:25:58.917] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:25:59.011] Server  LOG     Attempts error: {}
+[00:25:59.012] Server  LOG     Other database error: {}
+[00:25:59.117] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:26:26.497] Server  LOG     API called with keys: {}
+[00:26:27.859] Server  LOG     Attempts check skipped: undefined
+[00:26:27.860] Server  LOG     Video URL: "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+[00:26:27.860] Server  LOG     Fetching transcript...
+[00:26:30.370] Server  LOG     Transcript response status: 200
+[00:26:30.372] Server  LOG     Transcript data received
+[00:26:30.372] Server  LOG     Transcript length: 2089
+[00:26:30.373] Server  LOG     Calling Gemini...
+[00:26:32.954] Server  LOG     Gemini response received
+[00:26:34.973] Server  LOG     Error decrementing attempts: {}
+[00:26:34.973] Server  LOG     Summary generated, length: 1080 "attempts remaining:" Infinity
+[00:26:34.999] Server  LOG     API /user-attempts called
+[00:26:35.000] Server  LOG     Authorization header present: true
+[00:26:35.000] Server  LOG     Token received, validating...
+[00:26:35.079] Browser LOG     Refreshing user attempts after successful analysis
+[00:26:35.079] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:26:35.157] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:26:35.256] Server  LOG     Attempts error: {}
+[00:26:35.257] Server  LOG     Other database error: {}
+[00:26:35.391] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:27:52.087] Server  LOG     API called with keys: {}
+[00:27:54.660] Server  LOG     Unexpected error checking attempts: {}
+[00:27:54.662] Server  LOG     Video URL: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+[00:27:54.663] Server  LOG     Fetching transcript...
+[00:27:56.456] Server  LOG     Transcript response status: 200
+[00:27:56.457] Server  LOG     Transcript data received
+[00:27:56.457] Server  LOG     Transcript length: 217
+[00:27:56.458] Server  LOG     Calling Gemini...
+[00:27:58.675] Server  LOG     Gemini response received
+[00:27:59.108] Server  LOG     Error decrementing attempts: {}
+[00:27:59.109] Server  LOG     Summary generated, length: 131 "attempts remaining:" 4
+[00:27:59.134] Server  LOG     API /user-attempts called
+[00:27:59.134] Server  LOG     Authorization header present: true
+[00:27:59.135] Server  LOG     Token received, validating...
+[00:27:59.219] Browser LOG     Refreshing user attempts after successful analysis
+[00:27:59.219] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:27:59.272] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:27:59.407] Server  LOG     Attempts error: {}
+[00:27:59.407] Server  LOG     Other database error: {}
+[00:27:59.511] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:28:52.626] Server  LOG     API called with keys: {}
+[00:28:54.821] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:28:54.960] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:28:54.961] Server  LOG     Unexpected error checking attempts: {}
+[00:28:54.961] Server  LOG     Normalized current attempts: 5
+[00:28:54.963] Server  LOG     Video URL: "https://www.youtube.com/watch?v=jNQXAC9IVRw"
+[00:28:54.963] Server  LOG     Fetching transcript...
+[00:28:57.019] Server  LOG     Transcript response status: 200
+[00:28:57.021] Server  LOG     Transcript data received
+[00:28:57.022] Server  LOG     Transcript length: 217
+[00:28:57.023] Server  LOG     Calling Gemini...
+[00:28:58.963] Server  LOG     Gemini response received
+[00:28:59.057] Server  LOG     Error decrementing attempts: {}
+[00:28:59.057] Server  LOG     Summary generated, length: 290 "attempts remaining:" 4
+[00:28:59.092] Server  LOG     API /user-attempts called
+[00:28:59.092] Server  LOG     Authorization header present: true
+[00:28:59.092] Server  LOG     Token received, validating...
+[00:28:59.172] Browser LOG     Refreshing user attempts after successful analysis
+[00:28:59.172] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:28:59.226] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:28:59.358] Server  LOG     Attempts error: {}
+[00:28:59.358] Server  LOG     Other database error: {}
+[00:28:59.463] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:32:19.206] Server  LOG     API called with keys: {}
+[00:32:21.064] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:32:21.357] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:32:21.357] Server  LOG     Unexpected error checking attempts: {}
+[00:32:21.358] Server  LOG     Normalized current attempts: 5
+[00:32:21.359] Server  LOG     Video URL: "https://www.youtube.com/watch?v=8rSH8-pbHZ0"
+[00:32:21.360] Server  LOG     Fetching transcript...
+[00:32:29.308] Server  LOG     Transcript response status: 206
+[00:32:29.309] Server  LOG     Transcript data received
+[00:37:56.365] Server  LOG     API called with keys: {}
+[00:37:59.815] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:37:59.957] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:37:59.958] Server  LOG     Unexpected error checking attempts: {}
+[00:37:59.958] Server  LOG     Normalized current attempts: 5
+[00:37:59.960] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:37:59.961] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:38:00.459] Server  LOG     Error decrementing attempts: {}
+[00:38:00.459] Server  LOG     Fetching transcript...
+[00:38:02.306] Server  LOG     Transcript response status: 200
+[00:38:02.310] Server  LOG     Transcript data received
+[00:38:02.310] Server  LOG     Transcript length: 2089
+[00:38:02.311] Server  LOG     Calling Gemini...
+[00:38:05.227] Server  LOG     Gemini response received
+[00:38:05.227] Server  LOG     Summary generated, length: 885 "attempts remaining:" 4
+[00:38:05.256] Server  LOG     API /user-attempts called
+[00:38:05.257] Server  LOG     Authorization header present: true
+[00:38:05.257] Server  LOG     Token received, validating...
+[00:38:05.339] Browser LOG     Refreshing user attempts after successful analysis
+[00:38:05.339] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:38:05.769] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:38:05.910] Server  LOG     Attempts error: {}
+[00:38:05.911] Server  LOG     Other database error: {}
+[00:38:06.019] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:38:51.099] Server  LOG     API called with keys: {}
+[00:41:26.064] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:41:26.402] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:41:26.717] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:41:26.717] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:41:26.717] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763427210570}
+[00:41:31.015] Server  LOG     API /user-attempts called
+[00:41:31.016] Server  LOG     Authorization header present: true
+[00:41:31.017] Server  LOG     Token received, validating...
+[00:41:31.060] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:41:31.060] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:41:31.864] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:41:31.958] Server  LOG     Attempts error: {}
+[00:41:31.959] Server  LOG     Other database error: {}
+[00:41:32.063] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:41:39.391] Server  LOG     API called with keys: {}
+[00:41:39.962] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:41:40.057] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:41:40.058] Server  LOG     Unexpected error checking attempts: {}
+[00:41:40.059] Server  LOG     Normalized current attempts: 5
+[00:41:40.063] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:41:40.066] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:41:40.558] Server  LOG     Error decrementing attempts: {}
+[00:41:40.558] Server  LOG     Fetching transcript...
+[00:41:42.319] Server  LOG     Transcript response status: 200
+[00:41:42.321] Server  LOG     Transcript data received
+[00:41:42.322] Server  LOG     Transcript length: 2089
+[00:41:42.322] Server  LOG     Calling Gemini...
+[00:41:45.759] Server  LOG     Gemini response received
+[00:41:45.760] Server  LOG     Summary generated, length: 1345 "attempts remaining:" 4
+[00:41:45.789] Server  LOG     API /user-attempts called
+[00:41:45.790] Server  LOG     Authorization header present: true
+[00:41:45.790] Server  LOG     Token received, validating...
+[00:41:45.871] Browser LOG     Refreshing user attempts after successful analysis
+[00:41:45.872] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:41:46.275] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:41:46.408] Server  LOG     Attempts error: {}
+[00:41:46.408] Server  LOG     Other database error: {}
+[00:41:46.515] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:41:51.394] Browser LOG     Sign out button clicked
+[00:41:51.394] Browser LOG     Signing out...
+[00:41:51.521] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:41:51.521] Browser LOG     Sign out successful
+[00:41:51.521] Browser LOG     Sign out result: {}
+[00:41:55.687] Server  LOG     API /user-attempts called
+[00:41:55.688] Server  LOG     Authorization header present: true
+[00:41:55.688] Server  LOG     Token received, validating...
+[00:41:55.762] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:41:55.762] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:41:56.159] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:41:56.258] Server  LOG     Attempts error: {}
+[00:41:56.259] Server  LOG     Other database error: {}
+[00:41:56.365] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:42:23.809] Server  LOG     API called with keys: {}
+[00:42:24.308] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:42:24.407] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:42:24.408] Server  LOG     Unexpected error checking attempts: {}
+[00:42:24.409] Server  LOG     Normalized current attempts: 5
+[00:42:24.411] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:42:24.412] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:42:24.906] Server  LOG     Error decrementing attempts: {}
+[00:42:24.907] Server  LOG     Fetching transcript...
+[00:42:28.357] Server  LOG     Transcript response status: 200
+[00:42:28.359] Server  LOG     Transcript data received
+[00:42:28.360] Server  LOG     Transcript length: 2089
+[00:42:28.360] Server  LOG     Calling Gemini...
+[00:42:30.663] Server  LOG     Gemini response received
+[00:42:30.664] Server  LOG     Summary generated, length: 1444 "attempts remaining:" 4
+[00:42:30.689] Server  LOG     API /user-attempts called
+[00:42:30.690] Server  LOG     Authorization header present: true
+[00:42:30.691] Server  LOG     Token received, validating...
+[00:42:30.774] Browser LOG     Refreshing user attempts after successful analysis
+[00:42:30.775] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:42:31.176] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:42:31.310] Server  LOG     Attempts error: {}
+[00:42:31.310] Server  LOG     Other database error: {}
+[00:42:31.416] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:42:41.944] Server  LOG     API called with keys: {}
+[00:42:42.622] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:42:42.756] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:42:42.756] Server  LOG     Unexpected error checking attempts: {}
+[00:42:42.756] Server  LOG     Normalized current attempts: 5
+[00:42:42.757] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:42:42.758] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:42:43.256] Server  LOG     Error decrementing attempts: {}
+[00:42:43.257] Server  LOG     Fetching transcript...
+[00:42:46.056] Server  LOG     Transcript response status: 200
+[00:42:46.059] Server  LOG     Transcript data received
+[00:42:46.060] Server  LOG     Transcript length: 2089
+[00:42:46.061] Server  LOG     Calling Gemini...
+[00:42:48.516] Server  LOG     Gemini response received
+[00:42:48.518] Server  LOG     Summary generated, length: 1594 "attempts remaining:" 4
+[00:42:48.543] Server  LOG     API /user-attempts called
+[00:42:48.543] Server  LOG     Authorization header present: true
+[00:42:48.543] Server  LOG     Token received, validating...
+[00:42:48.628] Browser LOG     Refreshing user attempts after successful analysis
+[00:42:48.628] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:42:49.373] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:42:49.507] Server  LOG     Attempts error: {}
+[00:42:49.508] Server  LOG     Other database error: {}
+[00:42:49.612] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:42:58.013] Browser LOG     Sign out button clicked
+[00:42:58.013] Browser LOG     Signing out...
+[00:42:58.620] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:42:58.620] Browser LOG     Sign out successful
+[00:42:58.620] Browser LOG     Sign out result: {}
+[00:43:10.478] Server  LOG     API /user-attempts called
+[00:43:10.479] Server  LOG     Authorization header present: true
+[00:43:10.479] Server  LOG     Token received, validating...
+[00:43:10.482] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:43:10.482] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:43:11.062] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:11.164] Server  LOG     Attempts error: {}
+[00:43:11.165] Server  LOG     Other database error: {}
+[00:43:11.286] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:43:17.205] Server  LOG     API called with keys: {}
+[00:43:17.713] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:17.812] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:43:17.814] Server  LOG     Unexpected error checking attempts: {}
+[00:43:17.815] Server  LOG     Normalized current attempts: 5
+[00:43:17.816] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:43:17.816] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:43:18.309] Server  LOG     Error decrementing attempts: {}
+[00:43:18.310] Server  LOG     Fetching transcript...
+[00:43:21.506] Server  LOG     Transcript response status: 200
+[00:43:21.507] Server  LOG     Transcript data received
+[00:43:21.508] Server  LOG     Transcript length: 2089
+[00:43:21.510] Server  LOG     Calling Gemini...
+[00:43:23.710] Server  LOG     Gemini response received
+[00:43:23.711] Server  LOG     Summary generated, length: 834 "attempts remaining:" 4
+[00:43:23.738] Server  LOG     API /user-attempts called
+[00:43:23.738] Server  LOG     Authorization header present: true
+[00:43:23.738] Server  LOG     Token received, validating...
+[00:43:23.822] Browser LOG     Refreshing user attempts after successful analysis
+[00:43:23.822] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:43:24.224] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:24.357] Server  LOG     Attempts error: {}
+[00:43:24.358] Server  LOG     Other database error: {}
+[00:43:24.471] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:43:34.652] Server  LOG     API called with keys: {}
+[00:43:35.120] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:35.258] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:43:35.260] Server  LOG     Unexpected error checking attempts: {}
+[00:43:35.265] Server  LOG     Normalized current attempts: 5
+[00:43:35.266] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:43:35.266] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:43:35.758] Server  LOG     Error decrementing attempts: {}
+[00:43:35.759] Server  LOG     Fetching transcript...
+[00:43:37.759] Server  LOG     Transcript response status: 200
+[00:43:37.765] Server  LOG     Transcript data received
+[00:43:37.765] Server  LOG     Transcript length: 2089
+[00:43:37.766] Server  LOG     Calling Gemini...
+[00:43:40.162] Server  LOG     Gemini response received
+[00:43:40.163] Server  LOG     Summary generated, length: 845 "attempts remaining:" 4
+[00:43:40.191] Server  LOG     API /user-attempts called
+[00:43:40.191] Server  LOG     Authorization header present: true
+[00:43:40.192] Server  LOG     Token received, validating...
+[00:43:40.273] Browser LOG     Refreshing user attempts after successful analysis
+[00:43:40.273] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:43:40.673] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:40.807] Server  LOG     Attempts error: {}
+[00:43:40.808] Server  LOG     Other database error: {}
+[00:43:40.919] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:43:46.430] Server  LOG     API called with keys: {}
+[00:43:46.959] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:47.057] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:43:47.058] Server  LOG     Unexpected error checking attempts: {}
+[00:43:47.058] Server  LOG     Normalized current attempts: 5
+[00:43:47.060] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:43:47.061] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:43:47.508] Server  LOG     Error decrementing attempts: {}
+[00:43:47.509] Server  LOG     Fetching transcript...
+[00:43:49.409] Server  LOG     Transcript response status: 200
+[00:43:49.411] Server  LOG     Transcript data received
+[00:43:49.411] Server  LOG     Transcript length: 2089
+[00:43:49.412] Server  LOG     Calling Gemini...
+[00:43:52.361] Server  LOG     Gemini response received
+[00:43:52.362] Server  LOG     Summary generated, length: 1707 "attempts remaining:" 4
+[00:43:52.389] Server  LOG     API /user-attempts called
+[00:43:52.391] Server  LOG     Authorization header present: true
+[00:43:52.392] Server  LOG     Token received, validating...
+[00:43:52.469] Browser LOG     Refreshing user attempts after successful analysis
+[00:43:52.469] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:43:52.912] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:43:53.008] Server  LOG     Attempts error: {}
+[00:43:53.009] Server  LOG     Other database error: {}
+[00:43:53.113] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:44:00.582] Browser LOG     Sign out button clicked
+[00:44:00.582] Browser LOG     Signing out...
+[00:44:00.722] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:44:00.722] Browser LOG     Sign out successful
+[00:44:00.722] Browser LOG     Sign out result: {}
+[00:44:16.192] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:44:16.419] Server  LOG     API /user-attempts called
+[00:44:16.420] Server  LOG     Authorization header present: true
+[00:44:16.421] Server  LOG     Token received, validating...
+[00:44:16.507] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:44:16.507] Browser LOG     Auth state changed: INITIAL_SESSION 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:44:16.507] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:44:16.507] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:44:16.507] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:44:16.507] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763427380363}
+[00:44:17.599] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:44:17.600] Server  LOG     Using fallback - returning default attempts
+[00:44:17.658] Server  LOG     API /user-attempts called
+[00:44:17.659] Server  LOG     Authorization header present: true
+[00:44:17.663] Server  LOG     Token received, validating...
+[00:44:17.705] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:44:17.979] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:44:17.980] Server  LOG     Using fallback - returning default attempts
+[00:44:18.084] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:44:36.522] Server  LOG     API called with keys: {}
+[00:44:37.337] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:44:42.787] Browser LOG     Sign out button clicked
+[00:44:42.787] Browser LOG     Signing out...
+[00:44:43.512] Browser ERROR   Sign out error: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:44:43.512] Browser LOG     Sign out result: {"error":{"__isAuthError":true,"name":"AuthSessionMissingError","status":400}}
+[00:44:43.512] Browser ERROR   Sign out failed: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:44:47.290] Browser LOG     Sign out button clicked
+[00:44:47.290] Browser LOG     Signing out...
+[00:44:47.460] Browser ERROR   Sign out error: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:44:47.460] Browser LOG     Sign out result: {"error":{"__isAuthError":true,"name":"AuthSessionMissingError","status":400}}
+[00:44:47.460] Browser ERROR   Sign out failed: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:44:49.774] Browser LOG     Sign out button clicked
+[00:44:49.774] Browser LOG     Signing out...
+[00:44:49.960] Browser ERROR   Sign out error: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:44:49.960] Browser LOG     Sign out result: {"error":{"__isAuthError":true,"name":"AuthSessionMissingError","status":400}}
+[00:44:49.960] Browser ERROR   Sign out failed: {"__isAuthError":true,"name":"AuthSessionMissingError","status":400}
+[00:45:55.791] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:45:56.139] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:45:56.760] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:45:56.760] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:45:56.760] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763427480618}
+[00:46:15.782] Server  LOG     API /user-attempts called
+[00:46:15.782] Server  LOG     Authorization header present: true
+[00:46:15.783] Server  LOG     Token received, validating...
+[00:46:15.810] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:46:15.810] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:46:16.614] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:46:16.707] Server  LOG     Attempts error: {}
+[00:46:16.708] Server  LOG     Other database error: {}
+[00:46:16.814] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:46:32.930] Server  LOG     API called with keys: {}
+[00:46:33.470] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:46:33.606] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:46:33.607] Server  LOG     Unexpected error checking attempts: {}
+[00:46:33.608] Server  LOG     Normalized current attempts: 5
+[00:46:33.609] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:46:33.609] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:46:34.056] Server  LOG     Error decrementing attempts: {}
+[00:46:34.058] Server  LOG     Fetching transcript...
+[00:46:36.256] Server  LOG     Transcript response status: 200
+[00:46:36.258] Server  LOG     Transcript data received
+[00:46:36.258] Server  LOG     Transcript length: 2089
+[00:46:36.258] Server  LOG     Calling Gemini...
+[00:46:39.262] Server  LOG     Gemini response received
+[00:46:39.265] Server  LOG     Summary generated, length: 1240 "attempts remaining:" 4
+[00:46:39.304] Server  LOG     API /user-attempts called
+[00:46:39.305] Server  LOG     Authorization header present: true
+[00:46:39.306] Server  LOG     Token received, validating...
+[00:46:39.383] Browser LOG     Refreshing user attempts after successful analysis
+[00:46:39.383] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:46:39.815] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:46:39.908] Server  LOG     Attempts error: {}
+[00:46:39.910] Server  LOG     Other database error: {}
+[00:46:40.018] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:46:52.218] Server  LOG     API called with keys: {}
+[00:46:52.756] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:46:52.858] Server  LOG     Attempts data from DB: null "Error:" {}
+[00:46:52.859] Server  LOG     Unexpected error checking attempts: {}
+[00:46:52.859] Server  LOG     Normalized current attempts: 5
+[00:46:52.861] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:46:52.861] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:46:53.408] Server  LOG     Error decrementing attempts: {}
+[00:46:53.410] Server  LOG     Fetching transcript...
+[00:46:55.758] Server  LOG     Transcript response status: 200
+[00:46:55.762] Server  LOG     Transcript data received
+[00:46:55.762] Server  LOG     Transcript length: 2089
+[00:46:55.763] Server  LOG     Calling Gemini...
+[00:46:58.713] Server  LOG     Gemini response received
+[00:46:58.713] Server  LOG     Summary generated, length: 1726 "attempts remaining:" 4
+[00:46:58.731] Server  LOG     API /user-attempts called
+[00:46:58.732] Server  LOG     Authorization header present: true
+[00:46:58.732] Server  LOG     Token received, validating...
+[00:46:58.819] Browser LOG     Refreshing user attempts after successful analysis
+[00:46:58.819] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:46:59.217] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:46:59.307] Server  LOG     Attempts error: {}
+[00:46:59.308] Server  LOG     Other database error: {}
+[00:46:59.415] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:52:25.374] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:25.969] Server  LOG     API /user-attempts called
+[00:52:25.969] Server  LOG     Authorization header present: true
+[00:52:25.969] Server  LOG     Token received, validating...
+[00:52:26.293] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:52:26.293] Browser LOG     Auth state changed: INITIAL_SESSION 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:52:26.293] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:52:26.293] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:52:26.293] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:52:26.293] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763427869919}
+[00:52:32.828] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:52:32.829] Server  LOG     Using fallback - returning default attempts
+[00:52:33.149] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:52:33.161] Server  LOG     API /user-attempts called
+[00:52:33.162] Server  LOG     Authorization header present: true
+[00:52:33.162] Server  LOG     Token received, validating...
+[00:52:33.800] Server  LOG     Auth error: AuthSessionMissingError: Auth session missing!
+[00:52:33.800] Server  LOG     Using fallback - returning default attempts
+[00:52:33.914] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[00:52:42.447] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:52:43.009] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:52:43.009] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:52:43.009] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763427886842}
+[00:52:43.009] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[00:53:54.410] Server  LOG     API /user-attempts called
+[00:53:54.410] Server  LOG     Authorization header present: true
+[00:53:54.410] Server  LOG     Token received, validating...
+[00:53:54.461] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:53:54.461] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:53:55.228] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:53:55.359] Server  LOG     Attempts error: {}
+[00:53:55.359] Server  LOG     Other database error: {}
+[00:53:55.465] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:54:03.638] Server  LOG     API called with keys: {}
+[00:54:04.116] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:54:04.311] Server  LOG     Attempts data from DB: {} "Error:" null
+[00:54:04.313] Server  LOG     Normalized current attempts: 5
+[00:54:04.315] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:54:04.315] Server  LOG     Decrementing attempts from 5 "to" 4
+[00:54:04.807] Server  LOG     Fetching transcript...
+[00:54:09.207] Server  LOG     Transcript response status: 200
+[00:54:09.212] Server  LOG     Transcript data received
+[00:54:09.217] Server  LOG     Transcript length: 2089
+[00:54:09.218] Server  LOG     Calling Gemini...
+[00:54:12.415] Server  LOG     Gemini response received
+[00:54:12.416] Server  LOG     Summary generated, length: 1715 "attempts remaining:" 4
+[00:54:12.438] Server  LOG     API /user-attempts called
+[00:54:12.438] Server  LOG     Authorization header present: true
+[00:54:12.438] Server  LOG     Token received, validating...
+[00:54:12.523] Browser LOG     Refreshing user attempts after successful analysis
+[00:54:12.523] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:54:12.959] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:54:13.057] Server  LOG     Attempts error: {}
+[00:54:13.058] Server  LOG     Other database error: {}
+[00:54:13.177] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:55:04.144] Browser LOG     Sign out button clicked
+[00:55:04.144] Browser LOG     Signing out...
+[00:55:04.909] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:55:04.910] Browser LOG     Sign out successful
+[00:55:04.910] Browser LOG     Sign out result: {}
+[00:55:13.999] Server  LOG     API /user-attempts called
+[00:55:14.000] Server  LOG     Authorization header present: true
+[00:55:14.000] Server  LOG     Token received, validating...
+[00:55:14.060] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:55:14.060] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[00:55:14.768] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[00:55:14.908] Server  LOG     Attempts error: {}
+[00:55:14.908] Server  LOG     Other database error: {}
+[00:55:15.015] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:55:31.119] Browser LOG     Sign out button clicked
+[00:55:31.119] Browser LOG     Signing out...
+[00:55:31.273] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:55:31.273] Browser LOG     Sign out successful
+[00:55:31.273] Browser LOG     Sign out result: {}
+[00:56:24.743] Server  LOG     API /user-attempts called
+[00:56:24.743] Server  LOG     Authorization header present: true
+[00:56:24.743] Server  LOG     Token received, validating...
+[00:56:24.811] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:56:24.811] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:56:25.215] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:56:25.308] Server  LOG     Attempts error: {}
+[00:56:25.309] Server  LOG     Other database error: {}
+[00:56:25.415] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:56:32.729] Server  LOG     API called with keys: {}
+[00:56:33.907] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:56:34.108] Server  LOG     Attempts data from DB: {} "Error:" null
+[00:56:34.109] Server  LOG     Normalized current attempts: 4
+[00:56:34.110] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:56:34.111] Server  LOG     Decrementing attempts from 4 "to" 3
+[00:56:34.608] Server  LOG     Fetching transcript...
+[00:56:36.408] Server  LOG     Transcript response status: 200
+[00:56:36.410] Server  LOG     Transcript data received
+[00:56:36.418] Server  LOG     Transcript length: 2089
+[00:56:36.418] Server  LOG     Calling Gemini...
+[00:56:38.412] Server  LOG     Gemini response received
+[00:56:38.413] Server  LOG     Summary generated, length: 827 "attempts remaining:" 3
+[00:56:38.442] Server  LOG     API /user-attempts called
+[00:56:38.442] Server  LOG     Authorization header present: true
+[00:56:38.443] Server  LOG     Token received, validating...
+[00:56:38.526] Browser LOG     Refreshing user attempts after successful analysis
+[00:56:38.526] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:56:38.920] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:56:39.360] Server  LOG     Attempts error: {}
+[00:56:39.361] Server  LOG     Other database error: {}
+[00:56:39.467] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:56:47.701] Server  LOG     API called with keys: {}
+[00:56:48.210] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:56:48.361] Server  LOG     Attempts data from DB: {} "Error:" null
+[00:56:48.361] Server  LOG     Normalized current attempts: 3
+[00:56:48.362] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[00:56:48.363] Server  LOG     Decrementing attempts from 3 "to" 2
+[00:56:48.912] Server  LOG     Fetching transcript...
+[00:56:51.471] Server  LOG     Transcript response status: 200
+[00:56:51.473] Server  LOG     Transcript data received
+[00:56:51.473] Server  LOG     Transcript length: 2089
+[00:56:51.474] Server  LOG     Calling Gemini...
+[00:56:54.060] Server  LOG     Gemini response received
+[00:56:54.061] Server  LOG     Summary generated, length: 1320 "attempts remaining:" 2
+[00:56:54.084] Server  LOG     API /user-attempts called
+[00:56:54.084] Server  LOG     Authorization header present: true
+[00:56:54.084] Server  LOG     Token received, validating...
+[00:56:54.172] Browser LOG     Refreshing user attempts after successful analysis
+[00:56:54.172] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[00:56:54.609] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[00:56:54.708] Server  LOG     Attempts error: {}
+[00:56:54.709] Server  LOG     Other database error: {}
+[00:56:54.817] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[00:56:57.658] Browser LOG     Sign out button clicked
+[00:56:57.658] Browser LOG     Signing out...
+[00:56:57.809] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[00:56:57.810] Browser LOG     Sign out successful
+[00:56:57.810] Browser LOG     Sign out result: {}
+[01:00:13.842] Server  LOG     API /user-attempts called
+[01:00:13.845] Server  LOG     Authorization header present: true
+[01:00:13.846] Server  LOG     Token received, validating...
+[01:00:13.862] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:00:13.862] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:00:14.627] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:00:14.758] Server  LOG     Attempts error: {}
+[01:00:14.759] Server  LOG     Other database error: {}
+[01:00:14.871] Browser LOG     User attempts loaded: {"attemptsRemaining":5}
+[01:02:51.515] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:02:51.515] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:02:51.515] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763428495405}
+[01:02:52.629] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:02:52.629] Browser ERROR   {"__isAuthError":true,"code":"refresh_token_not_found","name":"AuthApiError","status":400}
+[01:02:52.629] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:02:52.863] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[01:02:58.465] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:02:58.465] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:02:58.651] Server  LOG     API /user-attempts called
+[01:02:58.653] Server  LOG     Authorization header present: true
+[01:02:58.654] Server  LOG     Token received, validating...
+[01:02:59.364] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:02:59.610] Server  LOG     Attempts retrieved: 4
+[01:02:59.723] Browser LOG     User attempts loaded: {"attemptsRemaining":4}
+[01:03:21.684] Server  LOG     API called with keys: {}
+[01:03:23.061] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:03:23.206] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:03:23.207] Server  LOG     Normalized current attempts: 4
+[01:03:23.208] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:03:23.208] Server  LOG     Decrementing attempts from 4 "to" 3
+[01:03:23.705] Server  LOG     Fetching transcript...
+[01:03:27.866] Server  LOG     Transcript response status: 200
+[01:03:27.868] Server  LOG     Transcript data received
+[01:03:27.868] Server  LOG     Transcript length: 2089
+[01:03:27.869] Server  LOG     Calling Gemini...
+[01:03:31.614] Server  LOG     Gemini response received
+[01:03:31.614] Server  LOG     Summary generated, length: 1479 "attempts remaining:" 3
+[01:03:31.634] Server  LOG     API /user-attempts called
+[01:03:31.635] Server  LOG     Authorization header present: true
+[01:03:31.636] Server  LOG     Token received, validating...
+[01:03:31.727] Browser LOG     Refreshing user attempts after successful analysis
+[01:03:31.727] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:03:32.260] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:03:32.408] Server  LOG     Attempts retrieved: 3
+[01:03:32.555] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[01:05:14.037] Browser LOG     Sign out button clicked
+[01:05:14.037] Browser LOG     Signing out...
+[01:05:14.711] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:05:14.711] Browser LOG     Sign out successful
+[01:05:14.711] Browser LOG     Sign out result: {}
+[01:05:17.554] Server  LOG     API /user-attempts called
+[01:05:17.555] Server  LOG     Authorization header present: true
+[01:05:17.555] Server  LOG     Token received, validating...
+[01:05:17.620] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:05:17.621] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:05:18.017] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:05:18.207] Server  LOG     Attempts retrieved: 3
+[01:05:18.313] Browser LOG     User attempts loaded: {"attemptsRemaining":3}
+[01:05:28.119] Server  LOG     API called with keys: {}
+[01:05:28.621] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:05:28.758] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:05:28.758] Server  LOG     Normalized current attempts: 3
+[01:05:28.760] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:05:28.761] Server  LOG     Decrementing attempts from 3 "to" 2
+[01:05:29.255] Server  LOG     Fetching transcript...
+[01:05:31.007] Server  LOG     Transcript response status: 200
+[01:05:31.010] Server  LOG     Transcript data received
+[01:05:31.011] Server  LOG     Transcript length: 2089
+[01:05:31.011] Server  LOG     Calling Gemini...
+[01:05:34.018] Server  LOG     Gemini response received
+[01:05:34.019] Server  LOG     Summary generated, length: 2233 "attempts remaining:" 2
+[01:05:34.037] Server  LOG     API /user-attempts called
+[01:05:34.037] Server  LOG     Authorization header present: true
+[01:05:34.038] Server  LOG     Token received, validating...
+[01:05:34.130] Browser LOG     Refreshing user attempts after successful analysis
+[01:05:34.130] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:05:34.561] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:05:34.666] Server  LOG     Attempts retrieved: 2
+[01:05:34.773] Browser LOG     User attempts loaded: {"attemptsRemaining":2}
+[01:05:42.841] Browser LOG     Sign out button clicked
+[01:05:42.841] Browser LOG     Signing out...
+[01:05:42.959] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:05:42.959] Browser LOG     Sign out successful
+[01:05:42.959] Browser LOG     Sign out result: {}
+[01:06:06.139] Server  LOG     API /user-attempts called
+[01:06:06.140] Server  LOG     Authorization header present: true
+[01:06:06.140] Server  LOG     Token received, validating...
+[01:06:06.210] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:06:06.210] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:06:06.967] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:06:07.156] Server  LOG     Attempts retrieved: 2
+[01:06:07.260] Browser LOG     User attempts loaded: {"attemptsRemaining":2}
+[01:06:13.064] Browser LOG     Sign out button clicked
+[01:06:13.064] Browser LOG     Signing out...
+[01:06:13.213] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:06:13.213] Browser LOG     Sign out successful
+[01:06:13.213] Browser LOG     Sign out result: {}
+[01:07:30.380] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:07:30.679] Browser LOG     Auth state changed: INITIAL_SESSION undefined
+[01:07:30.679] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:07:30.680] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:07:30.680] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763428774578}
+[01:07:35.724] Server  LOG     API /user-attempts called
+[01:07:35.726] Server  LOG     Authorization header present: true
+[01:07:35.726] Server  LOG     Token received, validating...
+[01:07:35.769] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:07:35.769] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:07:36.513] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:07:36.657] Server  LOG     Attempts retrieved: 2
+[01:07:36.764] Browser LOG     User attempts loaded: {"attemptsRemaining":2}
+[01:07:42.712] Server  LOG     API called with keys: {}
+[01:07:43.227] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:07:43.409] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:07:43.410] Server  LOG     Normalized current attempts: 2
+[01:07:43.411] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:07:43.412] Server  LOG     Decrementing attempts from 2 "to" 1
+[01:07:43.910] Server  LOG     Fetching transcript...
+[01:07:45.858] Server  LOG     Transcript response status: 200
+[01:07:45.860] Server  LOG     Transcript data received
+[01:07:45.860] Server  LOG     Transcript length: 2089
+[01:07:45.860] Server  LOG     Calling Gemini...
+[01:07:48.914] Server  LOG     Gemini response received
+[01:07:48.914] Server  LOG     Summary generated, length: 1214 "attempts remaining:" 1
+[01:07:48.940] Server  LOG     API /user-attempts called
+[01:07:48.941] Server  LOG     Authorization header present: true
+[01:07:48.941] Server  LOG     Token received, validating...
+[01:07:49.020] Browser LOG     Refreshing user attempts after successful analysis
+[01:07:49.020] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:07:49.461] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:07:49.564] Server  LOG     Attempts retrieved: 1
+[01:07:49.669] Browser LOG     User attempts loaded: {"attemptsRemaining":1}
+[01:07:52.496] Browser LOG     Sign out button clicked
+[01:07:52.496] Browser LOG     Signing out...
+[01:07:52.716] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:07:52.716] Browser LOG     Sign out successful
+[01:07:52.716] Browser LOG     Sign out result: {}
+[01:07:57.365] Server  LOG     API /user-attempts called
+[01:07:57.365] Server  LOG     Authorization header present: true
+[01:07:57.365] Server  LOG     Token received, validating...
+[01:07:57.412] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:07:57.412] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:07:57.960] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:07:58.107] Server  LOG     Attempts retrieved: 2
+[01:07:58.212] Browser LOG     User attempts loaded: {"attemptsRemaining":2}
+[01:08:01.858] Server  LOG     API called with keys: {}
+[01:08:02.009] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:02.157] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:08:02.157] Server  LOG     Normalized current attempts: 2
+[01:08:02.158] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:08:02.158] Server  LOG     Decrementing attempts from 2 "to" 1
+[01:08:02.620] Server  LOG     Fetching transcript...
+[01:08:04.409] Server  LOG     Transcript response status: 200
+[01:08:04.413] Server  LOG     Transcript data received
+[01:08:04.415] Server  LOG     Transcript length: 2089
+[01:08:04.416] Server  LOG     Calling Gemini...
+[01:08:07.662] Server  LOG     Gemini response received
+[01:08:07.662] Server  LOG     Summary generated, length: 1122 "attempts remaining:" 1
+[01:08:07.690] Server  LOG     API /user-attempts called
+[01:08:07.691] Server  LOG     Authorization header present: true
+[01:08:07.693] Server  LOG     Token received, validating...
+[01:08:07.768] Browser LOG     Refreshing user attempts after successful analysis
+[01:08:07.768] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:08.163] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:08.262] Server  LOG     Attempts retrieved: 1
+[01:08:08.366] Browser LOG     User attempts loaded: {"attemptsRemaining":1}
+[01:08:22.354] Browser LOG     Sign out button clicked
+[01:08:22.354] Browser LOG     Signing out...
+[01:08:22.560] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:08:22.560] Browser LOG     Sign out successful
+[01:08:22.560] Browser LOG     Sign out result: {}
+[01:08:27.749] Server  LOG     API /user-attempts called
+[01:08:27.750] Server  LOG     Authorization header present: true
+[01:08:27.750] Server  LOG     Token received, validating...
+[01:08:27.824] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:27.824] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:28.172] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:28.510] Server  LOG     Attempts retrieved: 1
+[01:08:28.614] Browser LOG     User attempts loaded: {"attemptsRemaining":1}
+[01:08:33.683] Server  LOG     API called with keys: {}
+[01:08:34.216] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:34.407] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:08:34.412] Server  LOG     Normalized current attempts: 1
+[01:08:34.418] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:08:34.418] Server  LOG     Decrementing attempts from 1 "to" 0
+[01:08:35.006] Server  LOG     Fetching transcript...
+[01:08:37.269] Server  LOG     Transcript response status: 200
+[01:08:37.305] Server  LOG     Transcript data received
+[01:08:37.306] Server  LOG     Transcript length: 2089
+[01:08:37.306] Server  LOG     Calling Gemini...
+[01:08:39.759] Server  LOG     Gemini response received
+[01:08:39.760] Server  LOG     Summary generated, length: 1739 "attempts remaining:" 0
+[01:08:39.784] Server  LOG     API /user-attempts called
+[01:08:39.785] Server  LOG     Authorization header present: true
+[01:08:39.787] Server  LOG     Token received, validating...
+[01:08:39.871] Browser LOG     Refreshing user attempts after successful analysis
+[01:08:39.871] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:40.274] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:40.473] Server  LOG     Attempts retrieved: 0
+[01:08:40.579] Browser LOG     User attempts loaded: {"attemptsRemaining":0}
+[01:08:44.093] Browser LOG     Sign out button clicked
+[01:08:44.093] Browser LOG     Signing out...
+[01:08:44.225] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:08:44.225] Browser LOG     Sign out successful
+[01:08:44.225] Browser LOG     Sign out result: {}
+[01:08:52.787] Server  LOG     API /user-attempts called
+[01:08:52.790] Server  LOG     Authorization header present: true
+[01:08:52.790] Server  LOG     Token received, validating...
+[01:08:52.863] Browser LOG     Auth state changed: SIGNED_IN 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:52.863] Browser LOG     Loading attempts for user: 91e93901-cfb2-412a-b32a-eda2f2d2d006
+[01:08:53.275] Server  LOG     User validated, getting attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:53.507] Server  LOG     Attempts retrieved: 0
+[01:08:53.615] Browser LOG     User attempts loaded: {"attemptsRemaining":0}
+[01:08:58.430] Server  LOG     API called with keys: {}
+[01:08:59.260] Server  LOG     Checking attempts for user: "91e93901-cfb2-412a-b32a-eda2f2d2d006"
+[01:08:59.456] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:08:59.457] Server  LOG     Normalized current attempts: 0
+[01:09:09.858] Browser LOG     Sign out button clicked
+[01:09:09.858] Browser LOG     Signing out...
+[01:09:09.974] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:09:09.974] Browser LOG     Sign out successful
+[01:09:09.974] Browser LOG     Sign out result: {}
+[01:09:14.897] Server  LOG     API /user-attempts called
+[01:09:14.898] Server  LOG     Authorization header present: true
+[01:09:14.898] Server  LOG     Token received, validating...
+[01:09:14.968] Browser LOG     Auth state changed: SIGNED_IN 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:09:14.968] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:09:15.408] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:09:15.657] Server  LOG     Attempts retrieved: 1
+[01:09:15.764] Browser LOG     User attempts loaded: {"attemptsRemaining":1}
+[01:09:20.490] Server  LOG     API called with keys: {}
+[01:09:21.058] Server  LOG     Checking attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:09:21.307] Server  LOG     Attempts data from DB: {} "Error:" null
+[01:09:21.308] Server  LOG     Normalized current attempts: 1
+[01:09:21.310] Server  LOG     Video URL: "https://youtu.be/dQw4w9WgXcQ"
+[01:09:21.310] Server  LOG     Decrementing attempts from 1 "to" 0
+[01:09:21.815] Server  LOG     Fetching transcript...
+[01:09:23.758] Server  LOG     Transcript response status: 200
+[01:09:23.760] Server  LOG     Transcript data received
+[01:09:23.760] Server  LOG     Transcript length: 2089
+[01:09:23.761] Server  LOG     Calling Gemini...
+[01:09:25.962] Server  LOG     Gemini response received
+[01:09:25.962] Server  LOG     Summary generated, length: 876 "attempts remaining:" 0
+[01:09:25.992] Server  LOG     API /user-attempts called
+[01:09:25.992] Server  LOG     Authorization header present: true
+[01:09:25.992] Server  LOG     Token received, validating...
+[01:09:26.075] Browser LOG     Refreshing user attempts after successful analysis
+[01:09:26.075] Browser LOG     Loading attempts for user: 3a5bee93-6215-47f7-9f83-62a20d9ba7e6
+[01:09:26.423] Server  LOG     User validated, getting attempts for user: "3a5bee93-6215-47f7-9f83-62a20d9ba7e6"
+[01:09:26.610] Server  LOG     Attempts retrieved: 0
+[01:09:26.717] Browser LOG     User attempts loaded: {"attemptsRemaining":0}
+[01:09:29.693] Browser LOG     Sign out button clicked
+[01:09:29.693] Browser LOG     Signing out...
+[01:09:29.819] Browser LOG     Auth state changed: SIGNED_OUT undefined
+[01:09:29.819] Browser LOG     Sign out successful
+[01:09:29.819] Browser LOG     Sign out result: {}

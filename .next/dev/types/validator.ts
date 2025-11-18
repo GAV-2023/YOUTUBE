@@ -56,10 +56,28 @@ type RouteHandlerConfig<Route extends AppRouteHandlerRoutes = AppRouteHandlerRou
   type __Unused = __Check
 }
 
+// Validate ../../../app/api/create-tables/route.ts
+{
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/create-tables">> = Specific
+  const handler = {} as typeof import("../../../app/api/create-tables/route.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
 // Validate ../../../app/api/summarize/route.ts
 {
   type __IsExpected<Specific extends RouteHandlerConfig<"/api/summarize">> = Specific
   const handler = {} as typeof import("../../../app/api/summarize/route.js")
+  type __Check = __IsExpected<typeof handler>
+  // @ts-ignore
+  type __Unused = __Check
+}
+
+// Validate ../../../app/api/user-attempts/route.ts
+{
+  type __IsExpected<Specific extends RouteHandlerConfig<"/api/user-attempts">> = Specific
+  const handler = {} as typeof import("../../../app/api/user-attempts/route.js")
   type __Check = __IsExpected<typeof handler>
   // @ts-ignore
   type __Unused = __Check

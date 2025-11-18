@@ -54,6 +54,7 @@ export function SummarizerForm() {
       setSummary(data.summary)
 
       // Обновляем информацию о попытках пользователя
+      console.log('Refreshing user attempts after successful analysis')
       await refreshUserAttempts()
     } catch (err) {
       setError(err instanceof Error ? err.message : 'An error occurred')

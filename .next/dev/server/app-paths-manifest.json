@@ -1,3 +1,5 @@
 {
+  "/api/summarize/route": "app/api/summarize/route.js",
+  "/api/user-attempts/route": "app/api/user-attempts/route.js",
   "/page": "app/page.js"
 }

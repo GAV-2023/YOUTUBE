@@ -42,11 +42,9 @@ export function UserHeader() {
         </div>
 
         {/* Информация о попытках */}
-        {userAttempts && (
-          <Badge variant="outline" className="text-xs">
-            {userAttempts.attempts_remaining} бесплатных анализов
-          </Badge>
-        )}
+        <Badge variant="outline" className="text-xs">
+          {userAttempts ? `${userAttempts.attempts_remaining} бесплатных анализов` : 'Загрузка...'}
+        </Badge>
       </div>
 
       {/* Кнопка выхода */}

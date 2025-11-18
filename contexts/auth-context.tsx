@@ -66,22 +66,37 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     return () => subscription.unsubscribe()
   }, [])
 
-  // Загрузка информации о попытках пользователя
+  // Загрузка информации о попытках пользователя через API
   const loadUserAttempts = async (userId: string) => {
     try {
-      const { data, error } = await supabase
-        .from('user_free_attempts')
-        .select('*')
-        .eq('user_id', userId)
-        .single()
+      console.log('Loading attempts for user:', userId)
 
-      if (error && error.code !== 'PGRST116') { // PGRST116 = не найдено
-        console.error('Error loading user attempts:', error)
-      } else if (data) {
-        setUserAttempts(data)
+      // Получаем сессию для JWT токена
+      const { data: { session }, error: sessionError } = await supabase.auth.getSession()
+      if (sessionError || !session) {
+        console.log('No session for loading attempts')
+        setUserAttempts(null)
+        return
+      }
+
+      const response = await fetch('/api/user-attempts', {
+        headers: {
+          'Authorization': `Bearer ${session.access_token}`,
+        },
+      })
+
+      if (response.ok) {
+        const data = await response.json()
+        console.log('User attempts loaded:', data)
+        setUserAttempts({ id: userId, user_id: userId, attempts_remaining: data.attemptsRemaining, created_at: new Date().toISOString(), updated_at: new Date().toISOString() })
+      } else {
+        const errorData = await response.json()
+        console.error('Error loading attempts via API:', errorData)
+        setUserAttempts(null)
       }
     } catch (error) {
       console.error('Error in loadUserAttempts:', error)
+      setUserAttempts(null)
     }
   }
 

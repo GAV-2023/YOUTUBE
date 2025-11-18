@@ -1,18 +1,59 @@
 import { test, expect } from '@playwright/test';
 
+// Helper functions for authentication
+async function signIn(page: any, email: string = 'ooo.gros@yandex.ru', password: string = '1234567890') {
+  // Go to home page
+  await page.goto('/');
+
+  // Wait for auth state to load
+  await page.waitForLoadState('networkidle');
+
+  // Click login button if not already authenticated
+  const loginButton = page.locator('button:has-text("Войти")').or(page.locator('text=Войти').locator('xpath=ancestor::button'));
+  if (await loginButton.isVisible()) {
+    await loginButton.click();
+  }
+
+  // If login form appears, fill it out
+  if (await page.locator('input[type="email"]').isVisible()) {
+    await page.locator('input[type="email"]').fill(email);
+    await page.locator('input[type="password"]').fill(password);
+
+    const submitLoginButton = page.locator('button[type="submit"]:has-text("Войти")');
+    await submitLoginButton.click();
+
+    // Wait for redirect and loading
+    await page.waitForLoadState('networkidle');
+    await page.waitForTimeout(2000); // Allow auth state to update
+  }
+}
+
+async function signOut(page: any) {
+  const logoutButton = page.locator('button:has-text("Выйти")').or(page.locator('button:has-text("Выйти из аккаунта")'));
+  if (await logoutButton.isVisible()) {
+    await logoutButton.click();
+    await page.waitForTimeout(1000);
+  }
+}
+
 test.describe('YouTube Summarizer App', () => {
   test.beforeEach(async ({ page }) => {
-    // Переход на главную страницу приложения
+    // Sign out any existing user to test from clean state
+    await signOut(page);
   });
 
   test('should load the main page correctly', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first to access main page
+    await signIn(page);
 
-    // Проверяем заголовок
-    await expect(page.locator('h1')).toContainText('YT-Summarizer');
+    // Ждем загрузки страницы
+    await page.waitForLoadState('networkidle');
 
-    // Проверяем основной заголовок
+    // Проверяем основной заголовок страницы (он в h2)
     await expect(page.locator('h2')).toContainText('Получите суть любого YouTube-видео за секунды');
+
+    // Проверяем что есть заголовок в header
+    await expect(page.locator('text=YT-Summarizer')).toBeVisible();
 
     // Проверяем поле ввода
     await expect(page.locator('input[type="url"]')).toBeVisible();
@@ -32,7 +73,8 @@ test.describe('YouTube Summarizer App', () => {
   });
 
   test('should validate URL input', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first
+    await signIn(page);
 
     const input = page.locator('input[type="url"]');
     const submitButton = page.locator('button[type="submit"]');
@@ -52,7 +94,8 @@ test.describe('YouTube Summarizer App', () => {
   });
 
   test('should show loading state during API call', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first
+    await signIn(page);
 
     const input = page.locator('input[type="url"]');
     const submitButton = page.locator('button[type="submit"]');
@@ -83,7 +126,8 @@ test.describe('YouTube Summarizer App', () => {
   });
 
   test('should display summary result correctly', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first
+    await signIn(page);
 
     const input = page.locator('input[type="url"]');
     const submitButton = page.locator('button[type="submit"]');
@@ -114,7 +158,8 @@ test.describe('YouTube Summarizer App', () => {
   });
 
   test('should handle API errors gracefully', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first
+    await signIn(page);
 
     const input = page.locator('input[type="url"]');
     const submitButton = page.locator('button[type="submit"]');
@@ -143,7 +188,8 @@ test.describe('YouTube Summarizer App', () => {
   });
 
   test('should allow copying summary text', async ({ page }) => {
-    await page.goto('/');
+    // Sign in first
+    await signIn(page);
 
     const input = page.locator('input[type="url"]');
     const submitButton = page.locator('button[type="submit"]');
@@ -191,7 +237,8 @@ test.describe('YouTube Summarizer App', () => {
     // Устанавливаем мобильный viewport
     await page.setViewportSize({ width: 375, height: 667 });
 
-    await page.goto('/');
+    // Sign in first to access main page
+    await signIn(page);
 
     // Проверяем адаптивный дизайн
     await expect(page.locator('h2')).toContainText('Получите суть любого YouTube-видео за секунды');
@@ -229,5 +276,124 @@ test.describe('YouTube Summarizer App', () => {
 
     // Кнопка должна остаться disabled
     await expect(submitButton).toBeDisabled();
+  });
+
+  test('should display user attempts counter after login', async ({ page }) => {
+    await page.goto('/');
+
+    // Нажимаем кнопку входа
+    const loginButton = page.locator('button:has-text("Войти")');
+    await expect(loginButton).toBeVisible();
+    await loginButton.click();
+
+    // Ждем загрузки формы входа
+    await expect(page.locator('input[type="email"]')).toBeVisible();
+
+    // Вводим учетные данные
+    await page.locator('input[type="email"]').fill('ooo.gros@yandex.ru');
+    await page.locator('input[type="password"]').fill('1234567890');
+
+    // Нажимаем кнопку входа
+    const submitLoginButton = page.locator('button[type="submit"]:has-text("Войти")');
+    await expect(submitLoginButton).toBeVisible();
+    await submitLoginButton.click();
+
+    // Ждем перенаправления на главную страницу и загрузки пользовательских данных
+    await expect(page.locator('h1')).toContainText('YT-Summarizer');
+
+    // Даем время на загрузку данных пользователя (API вызовы)
+    await page.waitForTimeout(2000);
+
+    // Проверяем отображение счетчика попыток - он должен быть видимым и содержать число
+    const attemptsBadge = page.locator('text=бесплатных анализов');
+    await expect(attemptsBadge).toBeVisible();
+
+    // Проверяем, что в бейдже есть число (остаток попыток)
+    const attemptsText = await attemptsBadge.textContent();
+    expect(attemptsText).toContain('бесплатных анализов');
+
+    // Извлекаем число попыток и проверяем, что оно является числом
+    const attemptsNumber = parseInt(attemptsText?.replace(' бесплатных анализов', '') || '0');
+    expect(attemptsNumber).toBeGreaterThanOrEqual(0);
+    expect(attemptsNumber).toBeLessThanOrEqual(5);
+  });
+
+  test('should sign out user when logout button is clicked', async ({ page }) => {
+    await page.goto('/');
+
+    // Мокаем Supabase auth
+    await page.addInitScript(() => {
+      window.localStorage.setItem('supabase.auth.token', JSON.stringify({
+        access_token: 'test-token',
+        refresh_token: 'test-refresh',
+        user: {
+          id: 'test-user-id',
+          email: 'test@example.com',
+          user_metadata: {
+            name: 'Test User'
+          }
+        }
+      }));
+    });
+
+    // Мокаем API вызовы
+    await page.route('**/auth/v1/user', async route => {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          user: {
+            id: 'test-user-id',
+            email: 'test@example.com',
+            user_metadata: {
+              name: 'Test User'
+            }
+          }
+        })
+      });
+    });
+
+    await page.route('**/api/user-attempts', async route => {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          attemptsRemaining: 3
+        })
+      });
+    });
+
+    await page.route('**/auth/v1/logout', async route => {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({ success: true })
+      });
+    });
+
+    await page.reload();
+
+    // Ждем загрузки авторизованного состояния
+    await expect(page.locator('text=3 бесплатных анализов')).toBeVisible();
+
+    // Нажимаем кнопку выхода
+    const logoutButton = page.locator('button:has-text("Выйти")').or(page.locator('button:has-text("Выйти из аккаунта")'));
+    await expect(logoutButton).toBeVisible();
+    await logoutButton.click();
+
+    // Мокаем последующий вызов auth/v1/user для проверки выхода
+    await page.route('**/auth/v1/user', async route => {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({})
+      });
+    });
+
+    await page.reload();
+
+    // Проверяем, что пользователь вышел (нет кнопки выхода и счетчика)
+    await expect(page.locator('button:has-text("Выйти")')).not.toBeVisible();
+    await expect(page.locator('text=бесплатных анализов')).not.toBeVisible();
   });
 });
